@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "DuPont-Kennzahlenbaum": {
+      "placeholders_set": 8,
+      "defaults_keys": [
+        "nettoumsatz",
+        "variable_kosten",
+        "fixe_kosten",
+        "zahlungsmittel",
+        "debitoren",
+        "bestaende",
+        "anlagevermoegen"
+      ],
+      "computed_keys": [
+        "_gewinn",
+        "_gewinnmarge_prozent",
+        "_umlaufvermoegen_gesamt",
+        "_vermoegen_gesamt",
+        "_roa_prozent",
+        "_roe_prozent",
+        "_kostenquote_prozent"
+      ],
+      "reason": "Finanzcontrolling-Entity mit klassischen DuPont-Metriken: Gewinn aus Umsatz minus variable und fixe Kosten; Gewinnmarge als Prozentanteil; Vermögensaggregate (Umlaufvermögen + Anlagevermögen); Return-on-Assets (ROA) und Return-on-Equity (ROE) als zentrale Rentabilitätskennzahlen; Kostenquote zur Aufwand-Analyse. Alle Formeln nutzen field()-Referenzen ohne externe Dependencies — 7 computed-Einträge für vollständige DuPont-Baumanalyse."
+    }
+  }
+}

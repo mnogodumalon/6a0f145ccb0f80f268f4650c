@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "dupont_kennzahlenbaum",
+      "app_id": "6a0f144dddf4b8fe1c96d892",
+      "path": "/rest/apps/6a0f144dddf4b8fe1c96d892/records",
+      "allowed_fields": [
+        "nettoumsatz",
+        "variable_kosten",
+        "fixe_kosten",
+        "zahlungsmittel",
+        "debitoren",
+        "bestaende",
+        "anlagevermoegen",
+        "bezeichnung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "DuPont-Kennzahlenbaum — Formular"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "DupontKennzahlenbaumDialog.tsx": {
+    "nettoumsatz": "z. B. 1.200.000",
+    "variable_kosten": "z. B. 480.000",
+    "fixe_kosten": "z. B. 360.000",
+    "zahlungsmittel": "z. B. 150.000",
+    "debitoren": "z. B. 120.000",
+    "bestaende": "z. B. 80.000",
+    "anlagevermoegen": "z. B. 500.000",
+    "bezeichnung": "z. B. Q2 2026"
+  }
+}

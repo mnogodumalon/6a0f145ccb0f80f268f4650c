@@ -1,0 +1,1 @@
+- DuPont-Kennzahlenbaum (dupont_kennzahlenbaum): nettoumsatz[number], variable_kosten[number], fixe_kosten[number], zahlungsmittel[number], debitoren[number], bestaende[number], anlagevermoegen[number], bezeichnung[string/text]
